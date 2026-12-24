@@ -42,6 +42,7 @@ See the [key](#key) for explanations of the terms used in this list.
 * [InnoDB deep dive: commit phase](https://medium.com/@arbaudie.it/innodb-deep-dive-commit-phase-20e9022e98d5)
 * [Distributed, Multi-Database Transactions Involving MariaDB and PostgreSQL](https://vettabase.com/distributed-multi-database-transactions-involving-mariadb-and-postgresql/)
 * [Setup A HA Galera Cluster On Debian / Ubuntu In 9 Easy Steps](https://www.techaddressed.com/tutorials/setup-ha-galera-cluster/)
+* [MariaDB support dates](https://versiondude.net/support/mariadb) - Table of the recent MariaDB release series with their latest patch and end-of-support date, LTS series marked, useful to plan upgrades.
 
 **OS-Specific Articles**
 
