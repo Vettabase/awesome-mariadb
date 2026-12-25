@@ -46,6 +46,7 @@ See the [key](#key) for explanations of the terms used in this list.
 **OS-Specific Articles**
 
 * [How to install MariaDB on NetBSD?](https://www.librebyte.net/en/data-base/how-to-install-mariadb-on-netbsd/)
+* [Installing and securing MariaDB on a VPS (Chinese)](https://vpslu.com/reviews/vps-mariadb-install-secure-guide-2026-12.html) - Chinese guide for Ubuntu and Debian: install mariadb-server, run mariadb-secure-installation, keep bind-address local, create an application user and export a backup with mariadb-dump.
 
 ## Automation
 
