@@ -144,6 +144,7 @@ The following resources show how to integrate MariaDB with various other data te
 | [Geckoboard](https://www.geckoboard.com/)                        | [YES](https://www.geckoboard.com/product/data-sources/mariadb/) | Cloud | Cloud |
 | [MAD Designer](https://github.com/mthomason/MAD)                 | [YES](https://github.com/mthomason/MAD#readme) | Objective-C / macOS, iOS, Linux | [MIT](https://github.com/mthomason/MAD/blob/master/LICENSE) |
 | [Metabase](https://www.metabase.com/)                            | [YES](https://www.metabase.com/data_sources/mariadb) | JVM | [AGPL, Proprietary](https://github.com/metabase/metabase/blob/master/LICENSE.txt), [Cloud](https://www.metabase.com/pricing/) |
+| [MijaScope](https://github.com/XJOC/mijhar)                      | [YES](https://github.com/XJOC/mijhar#readme) | Rust / Linux, Docker | [MIT](https://github.com/XJOC/mijhar/blob/main/LICENSE) |
 | [Mode](https://mode.com/)                                        | [YES](https://mode.com/integrations/mariadb) | Cloud | Cloud |
 
 **Articles and Videos**
